@@ -1,0 +1,83 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+form {
+  text-align: center;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+button {
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 2px;
+  background-color: blue;
+  color: aliceblue;
+
+  transition: all linear 300ms;
+}
+button:hover {
+  background-color: #5d39d3;
+  cursor: pointer;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+.gallery-item {
+  width: calc((100% - 96px) / 3);
+}
+
+.link img {
+  display: block;
+  width: 100%;
+}
+.wrap {
+  display: flex;
+  gap: 16px;
+}
+.txt {
+  margin: 0;
+  padding: 8px;
+  color: #000000;
+}
+.loader {
+  --color-1: #000000;
+  --size: 1px;
+  width: calc(48 * var(--size));
+  height: calc(48 * var(--size));
+  border: calc(5 * var(--size)) solid var(--color-1);
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: flex;
+  justify-self: center;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.hidden {
+  display: none;
+}
